@@ -30,4 +30,3 @@ The analysis demonstrates how SQL can transform cybersecurity records into actio
 
 **Tools:** MySQL, SQL, Relational Database Analysis.
 
-**Dataset Note:** All records are synthetic and intended for educational purposes, not real-world threat intelligence.
