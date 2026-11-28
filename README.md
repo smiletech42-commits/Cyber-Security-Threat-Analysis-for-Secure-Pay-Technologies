@@ -1,6 +1,5 @@
-# Cyber-Security-Threat-Analysis-for-Secure-Pay-Technologies
+# Cyber Security Threat Analysis for Secure Pay Technologies
 
-# Cybersecurity Threat Analysis – SQL Project
 
 ## Project Overview
 This project analyses **1,500 cybersecurity incidents** recorded by SecurePay Technologies between January and March 2026 using SQL. The analysis explores attack patterns, severity levels, targeted departments and systems, source countries, and incident response performance across five relational tables.
