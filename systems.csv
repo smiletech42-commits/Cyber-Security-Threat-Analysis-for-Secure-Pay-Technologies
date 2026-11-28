@@ -1,0 +1,11 @@
+system_id,system_name,department,system_type,security_level
+SYS001,Payment Gateway,Finance,Web Application,High
+SYS002,Customer Portal,Customer Support,Web Application,Medium
+SYS003,Employee HR System,Human Resources,Internal Application,High
+SYS004,Email Server,IT,Email Server,Medium
+SYS005,Mobile Banking API,Finance,API,High
+SYS006,Inventory Platform,Operations,Database,Low
+SYS007,Admin Dashboard,IT,Web Application,High
+SYS008,Marketing CRM,Marketing,Database,Medium
+SYS009,File Sharing Server,IT,File Server,Low
+SYS010,Loan Processing System,Finance,Web Application,Medium

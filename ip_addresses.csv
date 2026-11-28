@@ -1,0 +1,121 @@
+ip_id,ip_address,country,is_blacklisted,threat_category
+IP001,198.51.100.1,Nigeria,No,Known Scanner
+IP002,198.51.100.2,United States,No,Credential Abuse
+IP003,198.51.100.3,United Kingdom,No,Botnet
+IP004,198.51.100.4,Germany,No,Suspicious Hosting
+IP005,198.51.100.5,India,No,Phishing Infrastructure
+IP006,198.51.100.6,Brazil,No,Unknown
+IP007,198.51.100.7,Russia,Yes,Known Scanner
+IP008,198.51.100.8,China,No,Credential Abuse
+IP009,198.51.100.9,South Africa,No,Botnet
+IP010,198.51.100.10,Netherlands,No,Suspicious Hosting
+IP011,198.51.100.11,Nigeria,No,Phishing Infrastructure
+IP012,198.51.100.12,United States,No,Unknown
+IP013,198.51.100.13,United Kingdom,Yes,Known Scanner
+IP014,198.51.100.14,Germany,Yes,Credential Abuse
+IP015,198.51.100.15,India,No,Botnet
+IP016,198.51.100.16,Brazil,No,Suspicious Hosting
+IP017,198.51.100.17,Russia,No,Phishing Infrastructure
+IP018,198.51.100.18,China,No,Unknown
+IP019,198.51.100.19,South Africa,No,Known Scanner
+IP020,198.51.100.20,Netherlands,No,Credential Abuse
+IP021,198.51.100.21,Nigeria,Yes,Botnet
+IP022,198.51.100.22,United States,No,Suspicious Hosting
+IP023,198.51.100.23,United Kingdom,No,Phishing Infrastructure
+IP024,198.51.100.24,Germany,No,Unknown
+IP025,198.51.100.25,India,No,Known Scanner
+IP026,198.51.100.26,Brazil,Yes,Credential Abuse
+IP027,198.51.100.27,Russia,No,Botnet
+IP028,198.51.100.28,China,Yes,Suspicious Hosting
+IP029,198.51.100.29,South Africa,No,Phishing Infrastructure
+IP030,198.51.100.30,Netherlands,No,Unknown
+IP031,198.51.100.31,Nigeria,No,Known Scanner
+IP032,198.51.100.32,United States,No,Credential Abuse
+IP033,198.51.100.33,United Kingdom,No,Botnet
+IP034,198.51.100.34,Germany,No,Suspicious Hosting
+IP035,198.51.100.35,India,Yes,Phishing Infrastructure
+IP036,198.51.100.36,Brazil,No,Unknown
+IP037,198.51.100.37,Russia,No,Known Scanner
+IP038,198.51.100.38,China,No,Credential Abuse
+IP039,198.51.100.39,South Africa,Yes,Botnet
+IP040,198.51.100.40,Netherlands,No,Suspicious Hosting
+IP041,198.51.100.41,Nigeria,No,Phishing Infrastructure
+IP042,198.51.100.42,United States,Yes,Unknown
+IP043,198.51.100.43,United Kingdom,No,Known Scanner
+IP044,198.51.100.44,Germany,No,Credential Abuse
+IP045,198.51.100.45,India,No,Botnet
+IP046,198.51.100.46,Brazil,No,Suspicious Hosting
+IP047,198.51.100.47,Russia,No,Phishing Infrastructure
+IP048,198.51.100.48,China,No,Unknown
+IP049,198.51.100.49,South Africa,Yes,Known Scanner
+IP050,198.51.100.50,Netherlands,No,Credential Abuse
+IP051,198.51.100.51,Nigeria,No,Botnet
+IP052,198.51.100.52,United States,Yes,Suspicious Hosting
+IP053,198.51.100.53,United Kingdom,No,Phishing Infrastructure
+IP054,198.51.100.54,Germany,No,Unknown
+IP055,198.51.100.55,India,No,Known Scanner
+IP056,198.51.100.56,Brazil,Yes,Credential Abuse
+IP057,198.51.100.57,Russia,No,Botnet
+IP058,198.51.100.58,China,No,Suspicious Hosting
+IP059,198.51.100.59,South Africa,No,Phishing Infrastructure
+IP060,198.51.100.60,Netherlands,No,Unknown
+IP061,198.51.100.61,Nigeria,No,Known Scanner
+IP062,198.51.100.62,United States,No,Credential Abuse
+IP063,198.51.100.63,United Kingdom,Yes,Botnet
+IP064,198.51.100.64,Germany,No,Suspicious Hosting
+IP065,198.51.100.65,India,Yes,Phishing Infrastructure
+IP066,198.51.100.66,Brazil,No,Unknown
+IP067,198.51.100.67,Russia,No,Known Scanner
+IP068,198.51.100.68,China,No,Credential Abuse
+IP069,198.51.100.69,South Africa,No,Botnet
+IP070,198.51.100.70,Netherlands,Yes,Suspicious Hosting
+IP071,198.51.100.71,Nigeria,No,Phishing Infrastructure
+IP072,198.51.100.72,United States,No,Unknown
+IP073,198.51.100.73,United Kingdom,No,Known Scanner
+IP074,198.51.100.74,Germany,No,Credential Abuse
+IP075,198.51.100.75,India,No,Botnet
+IP076,198.51.100.76,Brazil,No,Suspicious Hosting
+IP077,198.51.100.77,Russia,Yes,Phishing Infrastructure
+IP078,198.51.100.78,China,Yes,Unknown
+IP079,198.51.100.79,South Africa,No,Known Scanner
+IP080,198.51.100.80,Netherlands,No,Credential Abuse
+IP081,198.51.100.81,Nigeria,No,Botnet
+IP082,198.51.100.82,United States,No,Suspicious Hosting
+IP083,198.51.100.83,United Kingdom,No,Phishing Infrastructure
+IP084,198.51.100.84,Germany,Yes,Unknown
+IP085,198.51.100.85,India,No,Known Scanner
+IP086,198.51.100.86,Brazil,No,Credential Abuse
+IP087,198.51.100.87,Russia,No,Botnet
+IP088,198.51.100.88,China,No,Suspicious Hosting
+IP089,198.51.100.89,South Africa,No,Phishing Infrastructure
+IP090,198.51.100.90,Netherlands,No,Unknown
+IP091,198.51.100.91,Nigeria,Yes,Known Scanner
+IP092,198.51.100.92,United States,No,Credential Abuse
+IP093,198.51.100.93,United Kingdom,No,Botnet
+IP094,198.51.100.94,Germany,No,Suspicious Hosting
+IP095,198.51.100.95,India,No,Phishing Infrastructure
+IP096,198.51.100.96,Brazil,No,Unknown
+IP097,198.51.100.97,Russia,No,Known Scanner
+IP098,198.51.100.98,China,Yes,Credential Abuse
+IP099,198.51.100.99,South Africa,No,Botnet
+IP100,198.51.100.100,Netherlands,No,Suspicious Hosting
+IP101,198.51.100.101,Nigeria,No,Phishing Infrastructure
+IP102,198.51.100.102,United States,No,Unknown
+IP103,198.51.100.103,United Kingdom,No,Known Scanner
+IP104,198.51.100.104,Germany,Yes,Credential Abuse
+IP105,198.51.100.105,India,Yes,Botnet
+IP106,198.51.100.106,Brazil,No,Suspicious Hosting
+IP107,198.51.100.107,Russia,No,Phishing Infrastructure
+IP108,198.51.100.108,China,No,Unknown
+IP109,198.51.100.109,South Africa,No,Known Scanner
+IP110,198.51.100.110,Netherlands,No,Credential Abuse
+IP111,198.51.100.111,Nigeria,No,Botnet
+IP112,198.51.100.112,United States,Yes,Suspicious Hosting
+IP113,198.51.100.113,United Kingdom,No,Phishing Infrastructure
+IP114,198.51.100.114,Germany,No,Unknown
+IP115,198.51.100.115,India,No,Known Scanner
+IP116,198.51.100.116,Brazil,No,Credential Abuse
+IP117,198.51.100.117,Russia,Yes,Botnet
+IP118,198.51.100.118,China,No,Suspicious Hosting
+IP119,198.51.100.119,South Africa,Yes,Phishing Infrastructure
+IP120,198.51.100.120,Netherlands,No,Unknown
